@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Campus Papers Hub | Study Resources</title>
+  
+  <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- Google Fonts: Inter + Poppins for modern readability -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+
+<!-- NAVBAR (semantic) -->
+<nav>
+  <div class="logo">
+    <i class="fa-solid fa-graduation-cap"></i> Campus<span style="color:#facc15;">Hub</span>
+  </div>
+  <button class="menu-toggle" id="menuToggleBtn" aria-label="menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#papers"> Papers</a></li>
+    <li><a href="#contact"> Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1> Your Smart Study Vault</h1>
+  <p>Search, filter & download past papers from all faculties — instant access, zero clutter.</p>
+  <div class="search-badge">
+    <span><i class="fa-regular fa-clock"></i> Updated 2026</span>
+    <span><i class="fa-solid fa-database"></i> 100+ Papers</span>
+    <span><i class="fa-solid fa-download"></i> Free Access</span>
+  </div>
+</section>
+
+<!-- Faculty preview cards (enhanced UI) -->
+<div class="faculty-showcase">
+  <div class="feature-card">
+    <i class="fa-solid fa-laptop-code"></i>
+    <h3>IT Faculty</h3>
+    <p>HDIT, BAIT, Cyber Security, Data Science</p>
+  </div>
+  <div class="feature-card">
+    <i class="fa-solid fa-chart-line"></i>
+    <h3>Business Faculty</h3>
+    <p>Management, HR, Finance, Marketing</p>
+  </div>
+  <div class="feature-card">
+    <i class="fa-solid fa-gears"></i>
+    <h3>Engineering Faculty</h3>
+    <p>Civil, Software, Mechanical, Electronics</p>
+  </div>
+</div>
+
+<!-- SEARCH + FILTER COMPONENT -->
+<div class="search-section">
+  <div class="filter-container">
+    <div class="search-wrapper">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Search by subject, code or title...">
+    </div>
+    <div class="faculty-filter" id="facultyFilterGroup">
+      <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-layer-group"></i> All</button>
+      <button class="filter-btn" data-filter="IT"><i class="fa-solid fa-laptop-code"></i> IT</button>
+      <button class="filter-btn" data-filter="Business"><i class="fa-solid fa-chart-line"></i> Business</button>
+      <button class="filter-btn" data-filter="Engineering"><i class="fa-solid fa-gears"></i> Engineering</button>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- PAPERS DYNAMIC GRID -->
+<div id="papersGridContainer" class="papers-grid"></div>
+
+<footer id="contact">
+  <p><i class="fa-regular fa-copyright"></i> 2026 Campus Papers Hub — Elevate your learning experience</p>
+  <p style="margin-top: 8px; font-size: 0.75rem;"><i class="fa-solid fa-headset"></i> dananjayaruwan0@gmail.com | 📞 +94 77 028 0529</p>
+</footer>
+
+<!-- Custom JS -->
+<script src="/js/index.js"></script>
+
+</body>
+</html>
